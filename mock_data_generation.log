@@ -1,0 +1,525 @@
+2025-07-02 16:26:47,293 - INFO - Database connection established successfully!
+2025-07-02 16:26:47,293 - INFO - Starting mock data generation script...
+2025-07-02 16:26:47,293 - INFO - Starting data insertion process...
+2025-07-02 16:26:47,293 - INFO - Starting table creation process...
+2025-07-02 16:26:47,303 - INFO - Dropped table performance_analytics
+2025-07-02 16:26:47,305 - INFO - Dropped table dashboard_metrics
+2025-07-02 16:26:47,307 - INFO - Dropped table cdr_data
+2025-07-02 16:26:47,309 - INFO - Dropped table billing_data
+2025-07-02 16:26:47,313 - INFO - Dropped table account_info
+2025-07-02 16:26:47,314 - INFO - Dropped table rate_plan
+2025-07-02 16:26:47,315 - INFO - Dropped table wholesale_plan
+2025-07-02 16:26:47,328 - INFO - Created wholesale_plan table
+2025-07-02 16:26:47,331 - INFO - Created rate_plan table
+2025-07-02 16:26:47,342 - INFO - Created cdr_data table with indexes
+2025-07-02 16:26:47,352 - INFO - Created billing_data table with indexes
+2025-07-02 16:26:47,357 - INFO - Created account_info table with indexes
+2025-07-02 16:26:47,363 - INFO - Created dashboard_metrics table with indexes
+2025-07-02 16:26:47,372 - INFO - Created performance_analytics table with indexes
+2025-07-02 16:26:47,395 - INFO - All tables created successfully!
+2025-07-02 16:26:47,396 - INFO - Starting mock data generation...
+2025-07-02 16:26:47,396 - INFO - Generated 7 rate plan records
+2025-07-02 16:26:47,396 - INFO - Generated 3 wholesale plan records
+2025-07-02 16:26:47,398 - INFO - Generated 2000 unique SIM IDs
+2025-07-02 16:26:47,424 - INFO - Processed 200/2000 SIMs
+2025-07-02 16:26:47,449 - INFO - Processed 400/2000 SIMs
+2025-07-02 16:26:47,476 - INFO - Processed 600/2000 SIMs
+2025-07-02 16:26:47,534 - INFO - Processed 800/2000 SIMs
+2025-07-02 16:26:47,561 - INFO - Processed 1000/2000 SIMs
+2025-07-02 16:26:47,587 - INFO - Processed 1200/2000 SIMs
+2025-07-02 16:26:47,614 - INFO - Processed 1400/2000 SIMs
+2025-07-02 16:26:47,642 - INFO - Processed 1600/2000 SIMs
+2025-07-02 16:26:47,668 - INFO - Processed 1800/2000 SIMs
+2025-07-02 16:26:47,694 - INFO - Processed 2000/2000 SIMs
+2025-07-02 16:26:47,694 - INFO - Generated 70587 CDR records
+2025-07-02 16:26:47,694 - INFO - Generated 12498 billing records
+2025-07-02 16:26:47,697 - INFO - Generated 6 dashboard metrics records
+2025-07-02 16:26:47,697 - INFO - Generated 150 performance analytics records
+2025-07-02 16:26:47,697 - INFO - Mock data generation completed in 0.30 seconds
+2025-07-02 16:26:47,797 - INFO - Inserting reference data...
+2025-07-02 16:26:47,814 - INFO - Inserted 7 rate plan records
+2025-07-02 16:26:47,818 - INFO - Inserted 3 wholesale plan records
+2025-07-02 16:26:47,818 - INFO - Inserting transactional data...
+2025-07-02 16:26:49,796 - INFO - Inserted 70587 CDR records
+2025-07-02 16:26:50,515 - INFO - Inserted 12498 billing records
+2025-07-02 16:26:50,857 - INFO - Inserted 12498 account records
+2025-07-02 16:26:50,857 - INFO - Inserting analytics data...
+2025-07-02 16:26:50,864 - INFO - Inserted 6 dashboard metrics records
+2025-07-02 16:26:50,884 - INFO - Inserted 150 performance analytics records
+2025-07-02 16:26:50,884 - INFO - All data inserted successfully!
+2025-07-02 16:26:50,889 - INFO - Verifying data insertion...
+2025-07-02 16:26:50,890 - INFO - Table rate_plan: 7 records
+2025-07-02 16:26:50,890 - INFO - Table wholesale_plan: 3 records
+2025-07-02 16:26:50,894 - INFO - Table cdr_data: 70,587 records
+2025-07-02 16:26:50,896 - INFO - Table billing_data: 12,498 records
+2025-07-02 16:26:50,897 - INFO - Table account_info: 12,498 records
+2025-07-02 16:26:50,898 - INFO - Table dashboard_metrics: 6 records
+2025-07-02 16:26:50,899 - INFO - Table performance_analytics: 150 records
+2025-07-02 16:26:50,899 - INFO - Script completed successfully!
+2025-07-03 10:50:56,324 - INFO - Database connection established successfully!
+2025-07-03 10:50:56,325 - INFO - 🚀 Starting comprehensive mock data generation script...
+2025-07-03 10:50:56,325 - INFO - Starting data insertion process...
+2025-07-03 10:50:56,326 - INFO - Starting table creation process...
+2025-07-03 10:50:56,336 - INFO - Dropped table performance_analytics
+2025-07-03 10:50:56,338 - INFO - Dropped table dashboard_metrics
+2025-07-03 10:50:56,339 - INFO - Dropped table cdr_data
+2025-07-03 10:50:56,343 - INFO - Dropped table billing_data
+2025-07-03 10:50:56,344 - INFO - Dropped table account_info
+2025-07-03 10:50:56,345 - INFO - Dropped table rate_plan
+2025-07-03 10:50:56,346 - INFO - Dropped table wholesale_plan
+2025-07-03 10:50:56,359 - INFO - Created wholesale_plan table
+2025-07-03 10:50:56,361 - INFO - Created rate_plan table
+2025-07-03 10:50:56,370 - INFO - Created cdr_data table with indexes
+2025-07-03 10:50:56,382 - INFO - Created billing_data table with indexes
+2025-07-03 10:50:56,387 - INFO - Created account_info table with indexes
+2025-07-03 10:50:56,392 - INFO - Created dashboard_metrics table with indexes
+2025-07-03 10:50:56,401 - INFO - Created performance_analytics table with indexes
+2025-07-03 10:50:56,427 - INFO - All tables created successfully!
+2025-07-03 10:50:56,427 - INFO - Starting mock data generation...
+2025-07-03 10:50:56,427 - INFO - Generated 7 rate plan records
+2025-07-03 10:50:56,427 - INFO - Generated 3 wholesale plan records
+2025-07-03 10:50:56,431 - INFO - Generated 5000 unique SIM IDs
+2025-07-03 10:50:56,560 - INFO - Processed 500/5000 SIMs
+2025-07-03 10:50:56,661 - INFO - Processed 1000/5000 SIMs
+2025-07-03 10:50:56,764 - INFO - Processed 1500/5000 SIMs
+2025-07-03 10:50:56,866 - INFO - Processed 2000/5000 SIMs
+2025-07-03 10:50:56,971 - INFO - Processed 2500/5000 SIMs
+2025-07-03 10:50:57,072 - INFO - Processed 3000/5000 SIMs
+2025-07-03 10:50:57,174 - INFO - Processed 3500/5000 SIMs
+2025-07-03 10:50:57,276 - INFO - Processed 4000/5000 SIMs
+2025-07-03 10:50:57,378 - INFO - Processed 4500/5000 SIMs
+2025-07-03 10:50:57,481 - INFO - Processed 5000/5000 SIMs
+2025-07-03 10:50:57,482 - INFO - Generated 274808 CDR records
+2025-07-03 10:50:57,482 - INFO - Generated 60469 billing records
+2025-07-03 10:50:57,486 - INFO - Generated 8 dashboard metrics records
+2025-07-03 10:50:57,488 - INFO - Generated 240 performance analytics records
+2025-07-03 10:50:57,488 - INFO - Mock data generation completed in 1.06 seconds
+2025-07-03 10:50:57,893 - INFO - Inserting reference data...
+2025-07-03 10:50:57,917 - INFO - ✓ Inserted 7 rate plan records
+2025-07-03 10:50:57,921 - INFO - ✓ Inserted 3 wholesale plan records
+2025-07-03 10:50:57,921 - INFO - Inserting transactional data...
+2025-07-03 10:51:05,913 - INFO - ✓ Inserted 274808 CDR records
+2025-07-03 10:51:09,378 - INFO - ✓ Inserted 60469 billing records
+2025-07-03 10:51:10,885 - INFO - ✓ Inserted 60469 account records
+2025-07-03 10:51:10,885 - INFO - Inserting analytics data...
+2025-07-03 10:51:10,895 - INFO - ✓ Inserted 8 dashboard metrics records
+2025-07-03 10:51:10,928 - INFO - ✓ Inserted 240 performance analytics records
+2025-07-03 10:51:10,928 - INFO - 🎉 All data inserted successfully!
+2025-07-03 10:51:10,944 - INFO - Verifying data insertion...
+2025-07-03 10:51:10,944 - INFO - ✓ rate_plan: 7 records
+2025-07-03 10:51:10,946 - INFO - ✓ wholesale_plan: 3 records
+2025-07-03 10:51:10,959 - INFO - ✓ cdr_data: 274,808 records
+2025-07-03 10:51:10,966 - INFO - ✓ billing_data: 60,469 records
+2025-07-03 10:51:10,971 - INFO - ✓ account_info: 60,469 records
+2025-07-03 10:51:10,972 - INFO - ✓ dashboard_metrics: 8 records
+2025-07-03 10:51:10,972 - INFO - ✓ performance_analytics: 240 records
+2025-07-03 10:51:10,972 - INFO - 🎯 Total records across all tables: 396,004
+2025-07-03 10:51:10,973 - INFO - ✅ Script completed successfully!
+2025-07-03 11:06:20,132 - INFO - Database connection established successfully!
+2025-07-03 11:06:20,132 - INFO - 🚀 Starting comprehensive mock data generation for all 7 tables...
+2025-07-03 11:06:20,132 - INFO - Starting comprehensive data insertion process...
+2025-07-03 11:06:20,132 - INFO - Starting table creation process...
+2025-07-03 11:06:20,139 - INFO - Dropped table performance_analytics
+2025-07-03 11:06:20,140 - INFO - Dropped table dashboard_metrics
+2025-07-03 11:06:20,142 - INFO - Dropped table cdr_data
+2025-07-03 11:06:20,146 - INFO - Dropped table billing_data
+2025-07-03 11:06:20,147 - INFO - Dropped table account_info
+2025-07-03 11:06:20,148 - INFO - Dropped table rate_plan
+2025-07-03 11:06:20,149 - INFO - Dropped table wholesale_plan
+2025-07-03 11:06:20,158 - INFO - Created wholesale_plan table
+2025-07-03 11:06:20,161 - INFO - Created rate_plan table
+2025-07-03 11:06:20,170 - INFO - Created cdr_data table with indexes
+2025-07-03 11:06:20,180 - INFO - Created billing_data table with indexes
+2025-07-03 11:06:20,185 - INFO - Created account_info table with indexes
+2025-07-03 11:06:20,191 - INFO - Created dashboard_metrics table with indexes
+2025-07-03 11:06:20,198 - INFO - Created performance_analytics table with indexes
+2025-07-03 11:06:20,218 - INFO - All 7 tables created successfully!
+2025-07-03 11:06:20,218 - INFO - Starting mock data generation for all tables...
+2025-07-03 11:06:20,218 - INFO - Generated 7 rate plan records
+2025-07-03 11:06:20,218 - INFO - Generated 3 wholesale plan records
+2025-07-03 11:06:20,222 - INFO - Generated 5000 unique SIM IDs
+2025-07-03 11:06:20,362 - INFO - Processed 500/5000 SIMs
+2025-07-03 11:06:20,472 - INFO - Processed 1000/5000 SIMs
+2025-07-03 11:06:20,581 - INFO - Processed 1500/5000 SIMs
+2025-07-03 11:06:20,690 - INFO - Processed 2000/5000 SIMs
+2025-07-03 11:06:20,798 - INFO - Processed 2500/5000 SIMs
+2025-07-03 11:06:20,907 - INFO - Processed 3000/5000 SIMs
+2025-07-03 11:06:21,019 - INFO - Processed 3500/5000 SIMs
+2025-07-03 11:06:21,127 - INFO - Processed 4000/5000 SIMs
+2025-07-03 11:06:21,236 - INFO - Processed 4500/5000 SIMs
+2025-07-03 11:06:21,345 - INFO - Processed 5000/5000 SIMs
+2025-07-03 11:06:21,345 - INFO - Generated 299890 CDR records
+2025-07-03 11:06:21,345 - INFO - Generated 61057 billing records
+2025-07-03 11:06:21,350 - INFO - Generated 8 dashboard metrics records
+2025-07-03 11:06:21,350 - INFO - Generated 240 performance analytics records
+2025-07-03 11:06:21,350 - INFO - Mock data generation completed in 1.13 seconds
+2025-07-03 11:06:21,779 - INFO - Inserting reference data...
+2025-07-03 11:06:21,797 - INFO - ✓ Inserted 7 rate plan records
+2025-07-03 11:06:21,802 - INFO - ✓ Inserted 3 wholesale plan records
+2025-07-03 11:06:21,802 - INFO - Inserting transactional data...
+2025-07-03 11:06:30,034 - INFO - ✓ Inserted 299890 CDR records
+2025-07-03 11:06:33,420 - INFO - ✓ Inserted 61057 billing records
+2025-07-03 11:06:34,921 - INFO - ✓ Inserted 61057 account records
+2025-07-03 11:06:34,922 - INFO - Inserting analytics data...
+2025-07-03 11:06:34,929 - INFO - ✓ Inserted 8 dashboard metrics records
+2025-07-03 11:06:34,958 - INFO - ✓ Inserted 240 performance analytics records
+2025-07-03 11:06:34,958 - INFO - 🎉 All data for 7 tables inserted successfully!
+2025-07-03 11:06:35,002 - INFO - Verifying data insertion for all 7 tables...
+2025-07-03 11:06:35,003 - INFO - ✓ rate_plan: 7 records
+2025-07-03 11:06:35,004 - INFO - ✓ wholesale_plan: 3 records
+2025-07-03 11:06:35,020 - INFO - ✓ cdr_data: 299,890 records
+2025-07-03 11:06:35,025 - INFO - ✓ billing_data: 61,057 records
+2025-07-03 11:06:35,029 - INFO - ✓ account_info: 61,057 records
+2025-07-03 11:06:35,030 - INFO - ✓ dashboard_metrics: 8 records
+2025-07-03 11:06:35,030 - INFO - ✓ performance_analytics: 240 records
+2025-07-03 11:06:35,030 - INFO - 🎯 Total records across all 7 tables: 422,262
+2025-07-03 11:06:35,031 - INFO - ✅ Complete script execution finished successfully!
+2025-07-03 11:10:41,497 - INFO - Database connection established successfully!
+2025-07-03 11:10:41,497 - INFO - 🚀 Starting comprehensive mock data generation for all 7 tables...
+2025-07-03 11:10:41,497 - INFO - Starting comprehensive data insertion process...
+2025-07-03 11:10:41,497 - INFO - Starting table creation process...
+2025-07-03 11:10:41,497 - INFO - Dropped table performance_analytics
+2025-07-03 11:10:41,510 - INFO - Dropped table dashboard_metrics
+2025-07-03 11:10:41,511 - INFO - Dropped table cdr_data
+2025-07-03 11:10:41,514 - INFO - Dropped table billing_data
+2025-07-03 11:10:41,516 - INFO - Dropped table account_info
+2025-07-03 11:10:41,516 - INFO - Dropped table rate_plan
+2025-07-03 11:10:41,517 - INFO - Dropped table wholesale_plan
+2025-07-03 11:10:41,525 - INFO - Created wholesale_plan table
+2025-07-03 11:10:41,525 - INFO - Created rate_plan table
+2025-07-03 11:10:41,536 - INFO - Created cdr_data table with indexes
+2025-07-03 11:10:41,547 - INFO - Created billing_data table with indexes
+2025-07-03 11:10:41,554 - INFO - Created account_info table with indexes
+2025-07-03 11:10:41,561 - INFO - Created dashboard_metrics table with indexes
+2025-07-03 11:10:41,567 - INFO - Created performance_analytics table with indexes
+2025-07-03 11:10:41,591 - INFO - All 7 tables created successfully!
+2025-07-03 11:10:41,591 - INFO - Starting mock data generation for all tables...
+2025-07-03 11:10:41,591 - INFO - Generated 7 rate plan records
+2025-07-03 11:10:41,591 - INFO - Generated 3 wholesale plan records
+2025-07-03 11:10:41,597 - INFO - Generated 5000 unique SIM IDs
+2025-07-03 11:10:41,726 - INFO - Processed 500/5000 SIMs
+2025-07-03 11:10:41,844 - INFO - Processed 1000/5000 SIMs
+2025-07-03 11:10:42,006 - INFO - Processed 1500/5000 SIMs
+2025-07-03 11:10:42,170 - INFO - Processed 2000/5000 SIMs
+2025-07-03 11:10:42,337 - INFO - Processed 2500/5000 SIMs
+2025-07-03 11:10:42,512 - INFO - Processed 3000/5000 SIMs
+2025-07-03 11:10:42,689 - INFO - Processed 3500/5000 SIMs
+2025-07-03 11:10:42,844 - INFO - Processed 4000/5000 SIMs
+2025-07-03 11:10:43,010 - INFO - Processed 4500/5000 SIMs
+2025-07-03 11:10:43,130 - INFO - Processed 5000/5000 SIMs
+2025-07-03 11:10:43,130 - INFO - Generated 298600 CDR records
+2025-07-03 11:10:43,131 - INFO - Generated 61125 billing records
+2025-07-03 11:10:43,135 - INFO - Generated 8 dashboard metrics records
+2025-07-03 11:10:43,135 - INFO - Generated 240 performance analytics records
+2025-07-03 11:10:43,135 - INFO - Mock data generation completed in 1.54 seconds
+2025-07-03 11:10:43,622 - INFO - Inserting reference data...
+2025-07-03 11:10:43,645 - INFO - ✓ Inserted 7 rate plan records
+2025-07-03 11:10:43,650 - INFO - ✓ Inserted 3 wholesale plan records
+2025-07-03 11:10:43,650 - INFO - Inserting transactional data...
+2025-07-03 11:10:51,976 - INFO - ✓ Inserted 298600 CDR records
+2025-07-03 11:10:55,405 - INFO - ✓ Inserted 61125 billing records
+2025-07-03 11:10:56,903 - INFO - ✓ Inserted 61125 account records
+2025-07-03 11:10:56,904 - INFO - Inserting analytics data...
+2025-07-03 11:10:56,911 - INFO - ✓ Inserted 8 dashboard metrics records
+2025-07-03 11:10:56,939 - INFO - ✓ Inserted 240 performance analytics records
+2025-07-03 11:10:56,939 - INFO - 🎉 All data for 7 tables inserted successfully!
+2025-07-03 11:10:56,986 - INFO - Verifying data insertion for all 7 tables...
+2025-07-03 11:10:56,987 - INFO - ✓ rate_plan: 7 records
+2025-07-03 11:10:56,988 - INFO - ✓ wholesale_plan: 3 records
+2025-07-03 11:10:57,004 - INFO - ✓ cdr_data: 298,600 records
+2025-07-03 11:10:57,010 - INFO - ✓ billing_data: 61,125 records
+2025-07-03 11:10:57,014 - INFO - ✓ account_info: 61,125 records
+2025-07-03 11:10:57,015 - INFO - ✓ dashboard_metrics: 8 records
+2025-07-03 11:10:57,016 - INFO - ✓ performance_analytics: 240 records
+2025-07-03 11:10:57,016 - INFO - 🎯 Total records across all 7 tables: 421,108
+2025-07-03 11:10:57,016 - INFO - ✅ Complete script execution finished successfully!
+2025-07-03 11:14:41,950 - INFO - Database connection established successfully!
+2025-07-03 11:14:41,951 - INFO - Starting mock data generation script...
+2025-07-03 11:14:41,951 - INFO - Starting data insertion process...
+2025-07-03 11:14:41,951 - INFO - Starting table creation process...
+2025-07-03 11:14:41,955 - INFO - Dropped table performance_analytics
+2025-07-03 11:14:41,956 - INFO - Dropped table dashboard_metrics
+2025-07-03 11:14:41,957 - INFO - Dropped table cdr_data
+2025-07-03 11:14:41,960 - INFO - Dropped table billing_data
+2025-07-03 11:14:41,961 - INFO - Dropped table account_info
+2025-07-03 11:14:41,962 - INFO - Dropped table rate_plan
+2025-07-03 11:14:41,963 - INFO - Dropped table wholesale_plan
+2025-07-03 11:14:41,968 - INFO - Created wholesale_plan table
+2025-07-03 11:14:41,970 - INFO - Created rate_plan table
+2025-07-03 11:14:41,978 - INFO - Created cdr_data table with indexes
+2025-07-03 11:14:41,986 - INFO - Created billing_data table with indexes
+2025-07-03 11:14:41,992 - INFO - Created account_info table with indexes
+2025-07-03 11:14:41,997 - INFO - Created dashboard_metrics table with indexes
+2025-07-03 11:14:42,004 - INFO - Created performance_analytics table with indexes
+2025-07-03 11:14:42,028 - INFO - All tables created successfully!
+2025-07-03 11:14:42,028 - INFO - Starting mock data generation...
+2025-07-03 11:14:42,029 - INFO - Generated 7 rate plan records
+2025-07-03 11:14:42,029 - INFO - Generated 3 wholesale plan records
+2025-07-03 11:14:42,031 - INFO - Generated 2000 unique SIM IDs
+2025-07-03 11:14:42,057 - INFO - Processed 200/2000 SIMs
+2025-07-03 11:14:42,083 - INFO - Processed 400/2000 SIMs
+2025-07-03 11:14:42,109 - INFO - Processed 600/2000 SIMs
+2025-07-03 11:14:42,167 - INFO - Processed 800/2000 SIMs
+2025-07-03 11:14:42,194 - INFO - Processed 1000/2000 SIMs
+2025-07-03 11:14:42,219 - INFO - Processed 1200/2000 SIMs
+2025-07-03 11:14:42,244 - INFO - Processed 1400/2000 SIMs
+2025-07-03 11:14:42,269 - INFO - Processed 1600/2000 SIMs
+2025-07-03 11:14:42,295 - INFO - Processed 1800/2000 SIMs
+2025-07-03 11:14:42,320 - INFO - Processed 2000/2000 SIMs
+2025-07-03 11:14:42,321 - INFO - Generated 70100 CDR records
+2025-07-03 11:14:42,321 - INFO - Generated 12709 billing records
+2025-07-03 11:14:42,324 - INFO - Generated 6 dashboard metrics records
+2025-07-03 11:14:42,324 - INFO - Generated 150 performance analytics records
+2025-07-03 11:14:42,324 - INFO - Mock data generation completed in 0.30 seconds
+2025-07-03 11:14:42,432 - INFO - Inserting reference data...
+2025-07-03 11:14:42,445 - INFO - Inserted 7 rate plan records
+2025-07-03 11:14:42,449 - INFO - Inserted 3 wholesale plan records
+2025-07-03 11:14:42,449 - INFO - Inserting transactional data...
+2025-07-03 11:14:44,314 - INFO - Inserted 70100 CDR records
+2025-07-03 11:14:44,996 - INFO - Inserted 12709 billing records
+2025-07-03 11:14:45,314 - INFO - Inserted 12709 account records
+2025-07-03 11:14:45,314 - INFO - Inserting analytics data...
+2025-07-03 11:14:45,332 - INFO - Inserted 6 dashboard metrics records
+2025-07-03 11:14:45,352 - INFO - Inserted 150 performance analytics records
+2025-07-03 11:14:45,352 - INFO - All data inserted successfully!
+2025-07-03 11:14:45,354 - INFO - Verifying data insertion...
+2025-07-03 11:14:45,358 - INFO - Table rate_plan: 7 records
+2025-07-03 11:14:45,359 - INFO - Table wholesale_plan: 3 records
+2025-07-03 11:14:45,362 - INFO - Table cdr_data: 70,100 records
+2025-07-03 11:14:45,365 - INFO - Table billing_data: 12,709 records
+2025-07-03 11:14:45,365 - INFO - Table account_info: 12,709 records
+2025-07-03 11:14:45,365 - INFO - Table dashboard_metrics: 6 records
+2025-07-03 11:14:45,365 - INFO - Table performance_analytics: 150 records
+2025-07-03 11:14:45,365 - INFO - Script completed successfully!
+2025-07-03 11:17:17,733 - INFO - Database connection established successfully!
+2025-07-03 11:17:17,734 - INFO - Starting mock data generation script...
+2025-07-03 11:17:17,734 - INFO - Starting data insertion process...
+2025-07-03 11:17:17,734 - INFO - Starting table creation process...
+2025-07-03 11:17:17,737 - INFO - Dropped table performance_analytics
+2025-07-03 11:17:17,739 - INFO - Dropped table dashboard_metrics
+2025-07-03 11:17:17,740 - INFO - Dropped table cdr_data
+2025-07-03 11:17:17,742 - INFO - Dropped table billing_data
+2025-07-03 11:17:17,744 - INFO - Dropped table account_info
+2025-07-03 11:17:17,744 - INFO - Dropped table rate_plan
+2025-07-03 11:17:17,745 - INFO - Dropped table wholesale_plan
+2025-07-03 11:17:17,751 - INFO - Created wholesale_plan table
+2025-07-03 11:17:17,753 - INFO - Created rate_plan table
+2025-07-03 11:17:17,762 - INFO - Created cdr_data table with indexes
+2025-07-03 11:17:17,769 - INFO - Created billing_data table with indexes
+2025-07-03 11:17:17,774 - INFO - Created account_info table with indexes
+2025-07-03 11:17:17,781 - INFO - Created dashboard_metrics table with indexes
+2025-07-03 11:17:17,789 - INFO - Created performance_analytics table with indexes
+2025-07-03 11:17:17,808 - INFO - All tables created successfully!
+2025-07-03 11:17:17,809 - INFO - Starting mock data generation...
+2025-07-03 11:17:17,809 - INFO - Generated 7 rate plan records
+2025-07-03 11:17:17,809 - INFO - Generated 3 wholesale plan records
+2025-07-03 11:17:17,811 - INFO - Generated 2000 unique SIM IDs
+2025-07-03 11:17:17,836 - INFO - Processed 200/2000 SIMs
+2025-07-03 11:17:17,862 - INFO - Processed 400/2000 SIMs
+2025-07-03 11:17:17,888 - INFO - Processed 600/2000 SIMs
+2025-07-03 11:17:17,944 - INFO - Processed 800/2000 SIMs
+2025-07-03 11:17:17,969 - INFO - Processed 1000/2000 SIMs
+2025-07-03 11:17:17,994 - INFO - Processed 1200/2000 SIMs
+2025-07-03 11:17:18,021 - INFO - Processed 1400/2000 SIMs
+2025-07-03 11:17:18,047 - INFO - Processed 1600/2000 SIMs
+2025-07-03 11:17:18,073 - INFO - Processed 1800/2000 SIMs
+2025-07-03 11:17:18,098 - INFO - Processed 2000/2000 SIMs
+2025-07-03 11:17:18,099 - INFO - Generated 69792 CDR records
+2025-07-03 11:17:18,099 - INFO - Generated 12675 billing records
+2025-07-03 11:17:18,102 - INFO - Generated 6 dashboard metrics records
+2025-07-03 11:17:18,102 - INFO - Generated 150 performance analytics records
+2025-07-03 11:17:18,102 - INFO - Mock data generation completed in 0.29 seconds
+2025-07-03 11:17:18,199 - INFO - Inserting reference data...
+2025-07-03 11:17:18,212 - INFO - Inserted 7 rate plan records
+2025-07-03 11:17:18,216 - INFO - Inserted 3 wholesale plan records
+2025-07-03 11:17:18,216 - INFO - Inserting transactional data...
+2025-07-03 11:17:20,200 - INFO - Inserted 69792 CDR records
+2025-07-03 11:17:20,940 - INFO - Inserted 12675 billing records
+2025-07-03 11:17:21,275 - INFO - Inserted 12675 account records
+2025-07-03 11:17:21,276 - INFO - Inserting analytics data...
+2025-07-03 11:17:21,281 - INFO - Inserted 6 dashboard metrics records
+2025-07-03 11:17:21,301 - INFO - Inserted 150 performance analytics records
+2025-07-03 11:17:21,301 - INFO - All data inserted successfully!
+2025-07-03 11:17:21,305 - INFO - Verifying data insertion...
+2025-07-03 11:17:21,306 - INFO - Table rate_plan: 7 records
+2025-07-03 11:17:21,306 - INFO - Table wholesale_plan: 3 records
+2025-07-03 11:17:21,311 - INFO - Table cdr_data: 69,792 records
+2025-07-03 11:17:21,313 - INFO - Table billing_data: 12,675 records
+2025-07-03 11:17:21,314 - INFO - Table account_info: 12,675 records
+2025-07-03 11:17:21,314 - INFO - Table dashboard_metrics: 6 records
+2025-07-03 11:17:21,315 - INFO - Table performance_analytics: 150 records
+2025-07-03 11:17:21,315 - INFO - Script completed successfully!
+2025-07-03 12:39:02,626 - INFO - Database connection established successfully!
+2025-07-03 12:39:02,626 - INFO - Starting mock data generation script...
+2025-07-03 12:39:02,626 - INFO - Starting data insertion process...
+2025-07-03 12:39:02,626 - INFO - Starting table creation process...
+2025-07-03 12:39:02,641 - INFO - Dropped table performance_analytics
+2025-07-03 12:39:02,647 - INFO - Dropped table dashboard_metrics
+2025-07-03 12:39:02,648 - INFO - Dropped table cdr_data
+2025-07-03 12:39:02,648 - INFO - Dropped table billing_data
+2025-07-03 12:39:02,649 - INFO - Dropped table account_info
+2025-07-03 12:39:02,649 - INFO - Dropped table rate_plan
+2025-07-03 12:39:02,649 - INFO - Dropped table wholesale_plan
+2025-07-03 12:39:02,661 - INFO - Created wholesale_plan table
+2025-07-03 12:39:02,661 - INFO - Created rate_plan table
+2025-07-03 12:39:02,679 - INFO - Created cdr_data table with indexes
+2025-07-03 12:39:02,694 - INFO - Created billing_data table with indexes
+2025-07-03 12:39:02,705 - INFO - Created account_info table with indexes
+2025-07-03 12:39:02,718 - INFO - Created dashboard_metrics table with indexes
+2025-07-03 12:39:02,729 - INFO - Created performance_analytics table with indexes
+2025-07-03 12:39:02,758 - INFO - All tables created successfully!
+2025-07-03 12:39:02,758 - INFO - Starting mock data generation...
+2025-07-03 12:39:02,758 - INFO - Generated 7 rate plan records
+2025-07-03 12:39:02,758 - INFO - Generated 3 wholesale plan records
+2025-07-03 12:39:02,763 - INFO - Generated 2000 unique SIM IDs
+2025-07-03 12:39:02,797 - INFO - Processed 200/2000 SIMs
+2025-07-03 12:39:02,838 - INFO - Processed 400/2000 SIMs
+2025-07-03 12:39:02,871 - INFO - Processed 600/2000 SIMs
+2025-07-03 12:39:02,992 - INFO - Processed 800/2000 SIMs
+2025-07-03 12:39:03,021 - INFO - Processed 1000/2000 SIMs
+2025-07-03 12:39:03,058 - INFO - Processed 1200/2000 SIMs
+2025-07-03 12:39:03,086 - INFO - Processed 1400/2000 SIMs
+2025-07-03 12:39:03,118 - INFO - Processed 1600/2000 SIMs
+2025-07-03 12:39:03,148 - INFO - Processed 1800/2000 SIMs
+2025-07-03 12:39:03,181 - INFO - Processed 2000/2000 SIMs
+2025-07-03 12:39:03,181 - INFO - Generated 70039 CDR records
+2025-07-03 12:39:03,182 - INFO - Generated 12713 billing records
+2025-07-03 12:39:03,185 - INFO - Generated 6 dashboard metrics records
+2025-07-03 12:39:03,185 - INFO - Generated 150 performance analytics records
+2025-07-03 12:39:03,185 - INFO - Mock data generation completed in 0.43 seconds
+2025-07-03 12:39:03,310 - INFO - Inserting reference data...
+2025-07-03 12:39:03,333 - INFO - Inserted 7 rate plan records
+2025-07-03 12:39:03,339 - INFO - Inserted 3 wholesale plan records
+2025-07-03 12:39:03,339 - INFO - Inserting transactional data...
+2025-07-03 12:39:05,443 - INFO - Inserted 70039 CDR records
+2025-07-03 12:39:06,141 - INFO - Inserted 12713 billing records
+2025-07-03 12:39:06,471 - INFO - Inserted 12713 account records
+2025-07-03 12:39:06,471 - INFO - Inserting analytics data...
+2025-07-03 12:39:06,477 - INFO - Inserted 6 dashboard metrics records
+2025-07-03 12:39:06,498 - INFO - Inserted 150 performance analytics records
+2025-07-03 12:39:06,500 - INFO - All data inserted successfully!
+2025-07-03 12:39:06,507 - INFO - Verifying data insertion...
+2025-07-03 12:39:06,508 - INFO - Table rate_plan: 7 records
+2025-07-03 12:39:06,509 - INFO - Table wholesale_plan: 3 records
+2025-07-03 12:39:06,513 - INFO - Table cdr_data: 70,039 records
+2025-07-03 12:39:06,515 - INFO - Table billing_data: 12,713 records
+2025-07-03 12:39:06,517 - INFO - Table account_info: 12,713 records
+2025-07-03 12:39:06,517 - INFO - Table dashboard_metrics: 6 records
+2025-07-03 12:39:06,518 - INFO - Table performance_analytics: 150 records
+2025-07-03 12:39:06,518 - INFO - Script completed successfully!
+2025-07-03 12:49:55,326 - INFO - Database connection established successfully!
+2025-07-03 12:49:55,327 - INFO - Starting mock data generation script...
+2025-07-03 12:49:55,327 - INFO - Starting data insertion process...
+2025-07-03 12:49:55,327 - INFO - Starting table creation process...
+2025-07-03 12:49:55,331 - INFO - Dropped table performance_analytics
+2025-07-03 12:49:55,333 - INFO - Dropped table dashboard_metrics
+2025-07-03 12:49:55,334 - INFO - Dropped table cdr_data
+2025-07-03 12:49:55,338 - INFO - Dropped table billing_data
+2025-07-03 12:49:55,339 - INFO - Dropped table account_info
+2025-07-03 12:49:55,340 - INFO - Dropped table rate_plan
+2025-07-03 12:49:55,341 - INFO - Dropped table wholesale_plan
+2025-07-03 12:49:55,348 - INFO - Created wholesale_plan table
+2025-07-03 12:49:55,351 - INFO - Created rate_plan table
+2025-07-03 12:49:55,359 - INFO - Created cdr_data table with indexes
+2025-07-03 12:49:55,370 - INFO - Created billing_data table with indexes
+2025-07-03 12:49:55,376 - INFO - Created account_info table with indexes
+2025-07-03 12:49:55,382 - INFO - Created dashboard_metrics table with indexes
+2025-07-03 12:49:55,391 - INFO - Created performance_analytics table with indexes
+2025-07-03 12:49:55,412 - INFO - All tables created successfully!
+2025-07-03 12:49:55,412 - INFO - Starting mock data generation...
+2025-07-03 12:49:55,412 - INFO - Generated 7 rate plan records
+2025-07-03 12:49:55,412 - INFO - Generated 3 wholesale plan records
+2025-07-03 12:49:55,414 - INFO - Generated 2000 unique SIM IDs
+2025-07-03 12:49:55,443 - INFO - Processed 200/2000 SIMs
+2025-07-03 12:49:55,470 - INFO - Processed 400/2000 SIMs
+2025-07-03 12:49:55,497 - INFO - Processed 600/2000 SIMs
+2025-07-03 12:49:55,550 - INFO - Processed 800/2000 SIMs
+2025-07-03 12:49:55,577 - INFO - Processed 1000/2000 SIMs
+2025-07-03 12:49:55,604 - INFO - Processed 1200/2000 SIMs
+2025-07-03 12:49:55,631 - INFO - Processed 1400/2000 SIMs
+2025-07-03 12:49:55,658 - INFO - Processed 1600/2000 SIMs
+2025-07-03 12:49:55,689 - INFO - Processed 1800/2000 SIMs
+2025-07-03 12:49:55,715 - INFO - Processed 2000/2000 SIMs
+2025-07-03 12:49:55,715 - INFO - Generated 69754 CDR records
+2025-07-03 12:49:55,716 - INFO - Generated 12660 billing records
+2025-07-03 12:49:55,719 - INFO - Generated 6 dashboard metrics records
+2025-07-03 12:49:55,719 - INFO - Generated 150 performance analytics records
+2025-07-03 12:49:55,719 - INFO - Mock data generation completed in 0.31 seconds
+2025-07-03 12:49:55,818 - INFO - Inserting reference data...
+2025-07-03 12:49:55,833 - INFO - Inserted 7 rate plan records
+2025-07-03 12:49:55,837 - INFO - Inserted 3 wholesale plan records
+2025-07-03 12:49:55,837 - INFO - Inserting transactional data...
+2025-07-03 12:49:57,838 - INFO - Inserted 69754 CDR records
+2025-07-03 12:49:58,580 - INFO - Inserted 12660 billing records
+2025-07-03 12:49:58,981 - INFO - Inserted 12660 account records
+2025-07-03 12:49:58,981 - INFO - Inserting analytics data...
+2025-07-03 12:49:58,989 - INFO - Inserted 6 dashboard metrics records
+2025-07-03 12:49:59,011 - INFO - Inserted 150 performance analytics records
+2025-07-03 12:49:59,012 - INFO - All data inserted successfully!
+2025-07-03 12:49:59,021 - INFO - Verifying data insertion...
+2025-07-03 12:49:59,022 - INFO - Table rate_plan: 7 records
+2025-07-03 12:49:59,022 - INFO - Table wholesale_plan: 3 records
+2025-07-03 12:49:59,027 - INFO - Table cdr_data: 69,754 records
+2025-07-03 12:49:59,029 - INFO - Table billing_data: 12,660 records
+2025-07-03 12:49:59,030 - INFO - Table account_info: 12,660 records
+2025-07-03 12:49:59,032 - INFO - Table dashboard_metrics: 6 records
+2025-07-03 12:49:59,033 - INFO - Table performance_analytics: 150 records
+2025-07-03 12:49:59,033 - INFO - Script completed successfully!
+2025-07-03 18:09:04,955 - INFO - Database connection established successfully!
+2025-07-03 18:09:04,955 - INFO - Starting mock data generation script...
+2025-07-03 18:09:04,955 - INFO - Starting data insertion process...
+2025-07-03 18:09:04,955 - INFO - Starting table creation process...
+2025-07-03 18:09:04,971 - INFO - Dropped table performance_analytics
+2025-07-03 18:09:04,986 - INFO - Dropped table dashboard_metrics
+2025-07-03 18:09:04,989 - INFO - Dropped table cdr_data
+2025-07-03 18:09:04,992 - INFO - Dropped table billing_data
+2025-07-03 18:09:04,995 - INFO - Dropped table account_info
+2025-07-03 18:09:04,996 - INFO - Dropped table rate_plan
+2025-07-03 18:09:04,998 - INFO - Dropped table wholesale_plan
+2025-07-03 18:09:05,016 - INFO - Created wholesale_plan table
+2025-07-03 18:09:05,016 - INFO - Created rate_plan table
+2025-07-03 18:09:05,029 - INFO - Created cdr_data table with indexes
+2025-07-03 18:09:05,041 - INFO - Created billing_data table with indexes
+2025-07-03 18:09:05,047 - INFO - Created account_info table with indexes
+2025-07-03 18:09:05,055 - INFO - Created dashboard_metrics table with indexes
+2025-07-03 18:09:05,063 - INFO - Created performance_analytics table with indexes
+2025-07-03 18:09:05,091 - INFO - All tables created successfully!
+2025-07-03 18:09:05,091 - INFO - Starting mock data generation...
+2025-07-03 18:09:05,091 - INFO - Generated 7 rate plan records
+2025-07-03 18:09:05,091 - INFO - Generated 3 wholesale plan records
+2025-07-03 18:09:05,093 - INFO - Generated 2000 unique SIM IDs
+2025-07-03 18:09:05,119 - INFO - Processed 200/2000 SIMs
+2025-07-03 18:09:05,145 - INFO - Processed 400/2000 SIMs
+2025-07-03 18:09:05,174 - INFO - Processed 600/2000 SIMs
+2025-07-03 18:09:05,223 - INFO - Processed 800/2000 SIMs
+2025-07-03 18:09:05,259 - INFO - Processed 1000/2000 SIMs
+2025-07-03 18:09:05,283 - INFO - Processed 1200/2000 SIMs
+2025-07-03 18:09:05,310 - INFO - Processed 1400/2000 SIMs
+2025-07-03 18:09:05,332 - INFO - Processed 1600/2000 SIMs
+2025-07-03 18:09:05,361 - INFO - Processed 1800/2000 SIMs
+2025-07-03 18:09:05,386 - INFO - Processed 2000/2000 SIMs
+2025-07-03 18:09:05,387 - INFO - Generated 69885 CDR records
+2025-07-03 18:09:05,387 - INFO - Generated 12727 billing records
+2025-07-03 18:09:05,390 - INFO - Generated 6 dashboard metrics records
+2025-07-03 18:09:05,390 - INFO - Generated 150 performance analytics records
+2025-07-03 18:09:05,390 - INFO - Mock data generation completed in 0.30 seconds
+2025-07-03 18:09:05,481 - INFO - Inserting reference data...
+2025-07-03 18:09:05,514 - INFO - Inserted 7 rate plan records
+2025-07-03 18:09:05,517 - INFO - Inserted 3 wholesale plan records
+2025-07-03 18:09:05,518 - INFO - Inserting transactional data...
+2025-07-03 18:09:07,489 - INFO - Inserted 69885 CDR records
+2025-07-03 18:09:08,223 - INFO - Inserted 12727 billing records
+2025-07-03 18:09:08,578 - INFO - Inserted 12727 account records
+2025-07-03 18:09:08,578 - INFO - Inserting analytics data...
+2025-07-03 18:09:08,585 - INFO - Inserted 6 dashboard metrics records
+2025-07-03 18:09:08,605 - INFO - Inserted 150 performance analytics records
+2025-07-03 18:09:08,605 - INFO - All data inserted successfully!
+2025-07-03 18:09:08,609 - INFO - Verifying data insertion...
+2025-07-03 18:09:08,610 - INFO - Table rate_plan: 7 records
+2025-07-03 18:09:08,610 - INFO - Table wholesale_plan: 3 records
+2025-07-03 18:09:08,615 - INFO - Table cdr_data: 69,885 records
+2025-07-03 18:09:08,617 - INFO - Table billing_data: 12,727 records
+2025-07-03 18:09:08,618 - INFO - Table account_info: 12,727 records
+2025-07-03 18:09:08,618 - INFO - Table dashboard_metrics: 6 records
+2025-07-03 18:09:08,619 - INFO - Table performance_analytics: 150 records
+2025-07-03 18:09:08,619 - INFO - Script completed successfully!
