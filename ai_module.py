@@ -21,7 +21,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # PostgreSQL connection for local database
-DB_URI = "postgresql://postgres:postgres@localhost:5432/ai_module_db"
+DB_URI = "postgresql://postgres:manu9402*#@localhost:5433/ai_module_db"
 
 try:
     engine = create_engine(DB_URI, echo=False, pool_pre_ping=True)

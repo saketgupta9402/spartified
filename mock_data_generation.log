@@ -523,3 +523,67 @@
 2025-07-03 18:09:08,618 - INFO - Table dashboard_metrics: 6 records
 2025-07-03 18:09:08,619 - INFO - Table performance_analytics: 150 records
 2025-07-03 18:09:08,619 - INFO - Script completed successfully!
+2026-01-09 12:32:51,440 - ERROR - Failed to connect to database: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-01-09 12:33:54,000 - INFO - Database connection established successfully!
+2026-01-09 12:33:54,000 - INFO - Starting mock data generation script...
+2026-01-09 12:33:54,001 - INFO - Starting data insertion process...
+2026-01-09 12:33:54,002 - INFO - Starting table creation process...
+2026-01-09 12:33:54,195 - INFO - Dropped table performance_analytics
+2026-01-09 12:33:54,234 - INFO - Dropped table dashboard_metrics
+2026-01-09 12:33:54,503 - INFO - Dropped table cdr_data
+2026-01-09 12:33:54,676 - INFO - Dropped table billing_data
+2026-01-09 12:33:54,678 - INFO - Dropped table account_info
+2026-01-09 12:33:54,679 - INFO - Dropped table rate_plan
+2026-01-09 12:33:54,681 - INFO - Dropped table wholesale_plan
+2026-01-09 12:33:54,930 - INFO - Created wholesale_plan table
+2026-01-09 12:33:54,935 - INFO - Created rate_plan table
+2026-01-09 12:33:54,997 - INFO - Created cdr_data table with indexes
+2026-01-09 12:33:55,225 - INFO - Created billing_data table with indexes
+2026-01-09 12:33:55,236 - INFO - Created account_info table with indexes
+2026-01-09 12:33:55,325 - INFO - Created dashboard_metrics table with indexes
+2026-01-09 12:33:55,344 - INFO - Created performance_analytics table with indexes
+2026-01-09 12:33:56,848 - INFO - All tables created successfully!
+2026-01-09 12:33:56,849 - INFO - Starting mock data generation...
+2026-01-09 12:33:57,443 - INFO - Generated 7 rate plan records
+2026-01-09 12:33:57,444 - INFO - Generated 3 wholesale plan records
+2026-01-09 12:33:57,447 - INFO - Generated 2000 unique SIM IDs
+2026-01-09 12:33:57,484 - INFO - Processed 200/2000 SIMs
+2026-01-09 12:33:57,519 - INFO - Processed 400/2000 SIMs
+2026-01-09 12:33:57,553 - INFO - Processed 600/2000 SIMs
+2026-01-09 12:33:57,586 - INFO - Processed 800/2000 SIMs
+2026-01-09 12:33:57,620 - INFO - Processed 1000/2000 SIMs
+2026-01-09 12:33:57,654 - INFO - Processed 1200/2000 SIMs
+2026-01-09 12:33:57,685 - INFO - Processed 1400/2000 SIMs
+2026-01-09 12:33:57,719 - INFO - Processed 1600/2000 SIMs
+2026-01-09 12:33:57,751 - INFO - Processed 1800/2000 SIMs
+2026-01-09 12:33:57,816 - INFO - Processed 2000/2000 SIMs
+2026-01-09 12:33:57,817 - INFO - Generated 70232 CDR records
+2026-01-09 12:33:57,817 - INFO - Generated 13486 billing records
+2026-01-09 12:33:57,821 - INFO - Generated 6 dashboard metrics records
+2026-01-09 12:33:57,821 - INFO - Generated 150 performance analytics records
+2026-01-09 12:33:57,821 - INFO - Mock data generation completed in 0.97 seconds
+2026-01-09 12:33:58,751 - INFO - Inserting reference data...
+2026-01-09 12:33:59,385 - INFO - Inserted 7 rate plan records
+2026-01-09 12:33:59,395 - INFO - Inserted 3 wholesale plan records
+2026-01-09 12:33:59,395 - INFO - Inserting transactional data...
+2026-01-09 12:34:05,571 - INFO - Inserted 70232 CDR records
+2026-01-09 12:34:06,471 - INFO - Inserted 13486 billing records
+2026-01-09 12:34:06,875 - INFO - Inserted 13486 account records
+2026-01-09 12:34:06,876 - INFO - Inserting analytics data...
+2026-01-09 12:34:06,883 - INFO - Inserted 6 dashboard metrics records
+2026-01-09 12:34:06,911 - INFO - Inserted 150 performance analytics records
+2026-01-09 12:34:06,912 - INFO - All data inserted successfully!
+2026-01-09 12:34:07,114 - INFO - Verifying data insertion...
+2026-01-09 12:34:07,124 - INFO - Table rate_plan: 7 records
+2026-01-09 12:34:07,125 - INFO - Table wholesale_plan: 3 records
+2026-01-09 12:34:07,131 - INFO - Table cdr_data: 70,232 records
+2026-01-09 12:34:07,133 - INFO - Table billing_data: 13,486 records
+2026-01-09 12:34:07,134 - INFO - Table account_info: 13,486 records
+2026-01-09 12:34:07,135 - INFO - Table dashboard_metrics: 6 records
+2026-01-09 12:34:07,136 - INFO - Table performance_analytics: 150 records
+2026-01-09 12:34:07,136 - INFO - Script completed successfully!

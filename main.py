@@ -28,7 +28,7 @@ from pathlib import Path
 from pinecone import Pinecone, ServerlessSpec  # Updated import
 import pdfplumber
 from docx import Document
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 # Add these imports after your existing imports
 import traceback
@@ -44,8 +44,10 @@ logger = logging.getLogger(__name__)
 
 # Load environment variables
 load_dotenv()
+openai_key = os.getenv('OPENAI_API_KEY')
+gemini_key = os.getenv('GOOGLE_GEMINI_API_KEY')
 logger.info(
-    f"Loaded environment variables: OPENAI_API_KEY={os.getenv('OPENAI_API_KEY')[:8]}..., GOOGLE_GEMINI_API_KEY={os.getenv('GOOGLE_GEMINI_API_KEY')[:8]}..."
+    f"Loaded environment variables: OPENAI_API_KEY={'***' + openai_key[:8] + '...' if openai_key else 'NOT SET'}, GOOGLE_GEMINI_API_KEY={'***' + gemini_key[:8] + '...' if gemini_key else 'NOT SET'}"
 )
 
 app = FastAPI()
@@ -59,6 +61,10 @@ app.add_middleware(
 )
 
 DB_URI = os.getenv("DATABASE_URL")
+if not DB_URI:
+    logger.error("DATABASE_URL not found in environment variables")
+    raise ValueError("DATABASE_URL not set")
+
 print(f"DEBUG: Database URL = {DB_URI}")
 try:
     engine = create_engine(DB_URI)
@@ -82,41 +88,66 @@ GEMINI_API_KEY = os.getenv("GOOGLE_GEMINI_API_KEY")
 PINECONE_API_KEY = os.getenv("PINECONE_API_KEY")
 PINECONE_ENV = os.getenv("PINECONE_ENV")
 
-# Verify API keys
+# Verify API keys (warn but don't fail)
+missing_keys = []
 for key, name in [
     (OPENAI_API_KEY, "OPENAI_API_KEY"),
     (GEMINI_API_KEY, "GOOGLE_GEMINI_API_KEY"),
     (PINECONE_API_KEY, "PINECONE_API_KEY"),
 ]:
     if not key:
-        logger.error(f"{name} not found in environment variables")
-        raise ValueError(f"{name} not set")
+        logger.warning(f"{name} not found in environment variables. Some features may not work.")
+        missing_keys.append(name)
 
-# OpenAI Client
-client = OpenAI(api_key=OPENAI_API_KEY)
+# OpenAI Client (only initialize if key is present)
+client = None
+if OPENAI_API_KEY:
+    try:
+        client = OpenAI(api_key=OPENAI_API_KEY)
+        logger.info("OpenAI client initialized successfully")
+    except Exception as e:
+        logger.error(f"Failed to initialize OpenAI client: {e}")
+else:
+    logger.warning("OpenAI client not initialized - OPENAI_API_KEY not set")
 
 # # Initialize Vertex AI and load embedding model
 # vertexai.init(project='gen-lang-client-0385886101', location='us-east1')  # Replace with your GCP project and region
 # embedding_model = TextEmbeddingModel.from_pretrained("textembedding-gecko@003")
 
-# Google Gemini Client
-genai.configure(api_key=GEMINI_API_KEY)
-gemini_model = genai.GenerativeModel("gemini-1.5-flash")
+# Google Gemini Client (only initialize if key is present)
+gemini_model = None
+if GEMINI_API_KEY:
+    try:
+        genai.configure(api_key=GEMINI_API_KEY)
+        gemini_model = genai.GenerativeModel("gemini-1.5-flash")
+        logger.info("Google Gemini client initialized successfully")
+    except Exception as e:
+        logger.error(f"Failed to initialize Gemini client: {e}")
+else:
+    logger.warning("Google Gemini client not initialized - GOOGLE_GEMINI_API_KEY not set")
 
-# Pinecone Client (Updated)
-pc = Pinecone(api_key=PINECONE_API_KEY)
+# Pinecone Client (only initialize if key is present)
+pc = None
+index = None
 INDEX_NAME = "knowledge-base"
 
-INDEX_NAME = "knowledge-base"
-if INDEX_NAME not in pc.list_indexes().names():
-    logger.info(f"Creating Pinecone index '{INDEX_NAME}' with dimension 768")
-    pc.create_index(
-        name=INDEX_NAME,
-        dimension=1536,  # Matches Vertex AI's textembedding-gecko@001 or text-embedding-005
-        metric="euclidean",
-        spec=ServerlessSpec(cloud="aws", region="us-east-1"),
-    )
-index = pc.Index(INDEX_NAME)
+if PINECONE_API_KEY:
+    try:
+        pc = Pinecone(api_key=PINECONE_API_KEY)
+        if INDEX_NAME not in pc.list_indexes().names():
+            logger.info(f"Creating Pinecone index '{INDEX_NAME}' with dimension 1536")
+            pc.create_index(
+                name=INDEX_NAME,
+                dimension=1536,  # Matches Vertex AI's textembedding-gecko@001 or text-embedding-005
+                metric="euclidean",
+                spec=ServerlessSpec(cloud="aws", region="us-east-1"),
+            )
+        index = pc.Index(INDEX_NAME)
+        logger.info("Pinecone client initialized successfully")
+    except Exception as e:
+        logger.error(f"Failed to initialize Pinecone client: {e}")
+else:
+    logger.warning("Pinecone client not initialized - PINECONE_API_KEY not set")
 
 # Ensure the index exists (create if it doesn't)
 # if INDEX_NAME not in pc.list_indexes().names():
@@ -158,6 +189,8 @@ def load_token_cache():
 
 def get_openai_embeddings(chunks):
     """Get embeddings using OpenAI's text-embedding-3-small model"""
+    if not client:
+        raise ValueError("OpenAI client not initialized. Please set OPENAI_API_KEY environment variable.")
     try:
         response = client.embeddings.create(
             model="text-embedding-3-small", input=chunks  # 1536 dimensions
@@ -282,6 +315,11 @@ class KnowledgeBaseRequest(BaseModel):
 # File upload and processing
 @app.post("/upload_knowledge_base")
 async def upload_knowledge_base(file: UploadFile = File(...)):
+    if not index:
+        raise HTTPException(
+            status_code=500, 
+            detail="Pinecone index not initialized. Please set PINECONE_API_KEY environment variable."
+        )
     try:
         # Extract text from file
         if file.filename.endswith(".pdf"):
@@ -329,6 +367,16 @@ async def upload_knowledge_base(file: UploadFile = File(...)):
 # Updated knowledge base endpoint with RAG
 @app.post("/knowledge_base")
 async def knowledge_base(request: KnowledgeBaseRequest):
+    if not index:
+        raise HTTPException(
+            status_code=500, 
+            detail="Pinecone index not initialized. Please set PINECONE_API_KEY environment variable."
+        )
+    if not gemini_model:
+        raise HTTPException(
+            status_code=500, 
+            detail="Gemini model not initialized. Please set GOOGLE_GEMINI_API_KEY environment variable."
+        )
     try:
         logger.info(f"Received query: {request.query}")
 
@@ -449,6 +497,9 @@ def resolve_time_period(query: str, current_date: datetime.datetime) -> str:
 @lru_cache(maxsize=100)
 def classify_query_intent_cached(query: str) -> str:
     """Cached version of intent classification with token tracking."""
+    if not client:
+        logger.warning("OpenAI client not available, defaulting to 'data' intent")
+        return "data"
     prompt = dedent(
         f"""
     Determine the intent of the user's query:
@@ -628,6 +679,11 @@ def generate_sql_query(
     """
     )
 
+    if not gemini_model:
+        raise HTTPException(
+            status_code=500, 
+            detail="Gemini model not initialized. Please set GOOGLE_GEMINI_API_KEY environment variable."
+        )
     try:
         response = gemini_model.generate_content(prompt)
         sql_query = response.text.strip()
@@ -693,6 +749,11 @@ def generate_analysis(query: str, data: list, history: list[Message]) -> str:
     Ensure the response is concise, readable, and completes the summary within 200 words, avoiding cutoff mid-sentence.
     """
     )
+    if not client:
+        raise HTTPException(
+            status_code=500, 
+            detail="OpenAI client not initialized. Please set OPENAI_API_KEY environment variable."
+        )
     try:
         response = client.chat.completions.create(
             model="gpt-4o-mini",
